@@ -1,0 +1,37 @@
+[
+  {
+    "titulo": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "autor": "Robert C. Martin",
+    "isbn": "978-0132350884",
+    "anoPublicacao": 2008,
+    "disponivel": true
+  },
+  {
+    "titulo": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "autor": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+    "isbn": "978-0201633612",
+    "anoPublicacao": 1994,
+    "disponivel": true
+  },
+  {
+    "titulo": "The Pragmatic Programmer: From Journeyman to Master",
+    "autor": "Andrew Hunt, David Thomas",
+    "isbn": "978-0201616224",
+    "anoPublicacao": 1999,
+    "disponivel": false
+  },
+  {
+    "titulo": "Refactoring: Improving the Design of Existing Code",
+    "autor": "Martin Fowler",
+    "isbn": "978-0201485677",
+    "anoPublicacao": 1999,
+    "disponivel": true
+  },
+  {
+    "titulo": "Introduction to Algorithms",
+    "autor": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "isbn": "978-0262033848",
+    "anoPublicacao": 2009,
+    "disponivel": false
+  }
+]

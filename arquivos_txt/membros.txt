@@ -1,0 +1,154 @@
+================================================================================
+                    DADOS DE TESTE - MEMBROS CADASTRADOS
+================================================================================
+
+
+Total de membros: 8
+
+================================================================================
+
+MEMBRO 1:
+---------
+Nome: João Silva Santos
+Matrícula: 2024001
+Telefone: (11) 98765-4321
+Endereço: Rua das Flores, 123 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 15/02/2024
+
+Observações:
+Membro ativo desde fevereiro de 2024.
+Sem pendências de empréstimos.
+
+================================================================================
+
+MEMBRO 2:
+---------
+Nome: Maria Oliveira Costa
+Matrícula: 2024002
+Telefone: (11) 99876-5432
+Endereço: Av. Paulista, 1000 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 20/02/2024
+
+Observações:
+Possui 1 empréstimo ativo (Design Patterns).
+Histórico de devoluções pontuais.
+
+================================================================================
+
+MEMBRO 3:
+---------
+Nome: Pedro Henrique Alves
+Matrícula: 2024003
+Telefone: (11) 97654-3210
+Endereço: Rua Augusta, 500 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 10/03/2024
+
+Observações:
+Membro frequente da biblioteca.
+Sem empréstimos ativos no momento.
+
+================================================================================
+
+MEMBRO 4:
+---------
+Nome: Ana Carolina Ferreira
+Matrícula: 2024004
+Telefone: (11) 96543-2109
+Endereço: Rua Oscar Freire, 200 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 15/03/2024
+
+Observações:
+Possui 1 empréstimo ativo (Refactoring).
+Cadastro recente e regular.
+
+================================================================================
+
+MEMBRO 5:
+---------
+Nome: Lucas Rodrigues Lima
+Matrícula: 2024005
+Telefone: (11) 95432-1098
+Endereço: Rua dos Três Irmãos, 350 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 25/03/2024
+
+Observações:
+Sem empréstimos ativos.
+Membro ativo e adimplente.
+
+================================================================================
+
+MEMBRO 6:
+---------
+Nome: Juliana Souza Martins
+Matrícula: 2024006
+Telefone: (11) 94321-0987
+Endereço: Av. Rebouças, 1500 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 05/04/2024
+
+Observações:
+Membro regular da biblioteca.
+Histórico limpo de empréstimos.
+
+================================================================================
+
+MEMBRO 7:
+---------
+Nome: Fernando Santos Pereira
+Matrícula: 2024007
+Telefone: (11) 93210-9876
+Endereço: Rua da Consolação, 800 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 15/04/2024
+
+Observações:
+Sem empréstimos no momento.
+Cadastro ativo desde abril.
+
+================================================================================
+
+MEMBRO 8:
+---------
+Nome: Camila Rodrigues Silva
+Matrícula: 2024008
+Telefone: (11) 92109-8765
+Endereço: Rua Haddock Lobo, 900 - São Paulo/SP
+Status: ATIVO
+Data de cadastro: 20/04/2024
+
+Observações:
+Membro mais recente cadastrado.
+Ainda sem histórico de empréstimos.
+
+================================================================================
+
+RESUMO:
+-------
+Total de membros cadastrados: 8
+Membros ativos: 8
+Membros com empréstimos ativos: 2
+Membros sem empréstimos: 6
+
+DADOS ESTATÍSTICOS:
+------------------
+- Todos os membros possuem matrícula no formato: 2024XXX
+- Período de cadastro: Fevereiro a Abril de 2024
+- Todos os telefones seguem formato (11) 9XXXX-XXXX
+- Todos os endereços são de São Paulo/SP
+- Taxa de adimplência: 100%
+
+PADRÕES UTILIZADOS:
+------------------
+- Matrícula: Ano (2024) + Número sequencial (001-008)
+- Telefone: DDD (11) + 9 dígitos com hífen
+- Endereço: Rua/Av + Nome + Número + Cidade/UF
+- Nome: Nome completo com sobrenome
+
+================================================================================
+                            FIM DO ARQUIVO
+================================================================================

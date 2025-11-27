@@ -1,0 +1,37 @@
+[
+  {
+    "nome": "João Silva Santos",
+    "telefone": "(11) 98765-4321",
+    "endereco": "Rua das Flores, 123 - São Paulo, SP",
+    "numeroMatricula": "M2024001",
+    "ativo": true
+  },
+  {
+    "nome": "Maria Oliveira Costa",
+    "telefone": "(21) 97654-3210",
+    "endereco": "Avenida Paulista, 456 - São Paulo, SP",
+    "numeroMatricula": "M2024002",
+    "ativo": true
+  },
+  {
+    "nome": "Pedro Henrique Almeida",
+    "telefone": "(31) 96543-2109",
+    "endereco": "Rua Sete de Setembro, 789 - Belo Horizonte, MG",
+    "numeroMatricula": "M2024003",
+    "ativo": true
+  },
+  {
+    "nome": "Ana Paula Rodrigues",
+    "telefone": "(41) 95432-1098",
+    "endereco": "Rua XV de Novembro, 321 - Curitiba, PR",
+    "numeroMatricula": "M2024004",
+    "ativo": false
+  },
+  {
+    "nome": "Carlos Eduardo Ferreira",
+    "telefone": "(51) 94321-0987",
+    "endereco": "Avenida Ipiranga, 654 - Porto Alegre, RS",
+    "numeroMatricula": "M2024005",
+    "ativo": true
+  }
+]

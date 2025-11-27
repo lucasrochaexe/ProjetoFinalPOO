@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "isbnLivro": "978-0201616224",
+    "matriculaMembro": "M2024001",
+    "dataEmprestimo": "2024-11-01T10:00:00.000Z",
+    "dataDevolucaoPrevista": "2024-11-15T10:00:00.000Z",
+    "dataDevolucaoReal": null,
+    "ativo": true
+  },
+  {
+    "id": "2",
+    "isbnLivro": "978-0262033848",
+    "matriculaMembro": "M2024002",
+    "dataEmprestimo": "2024-11-05T14:30:00.000Z",
+    "dataDevolucaoPrevista": "2024-11-19T14:30:00.000Z",
+    "dataDevolucaoReal": null,
+    "ativo": true
+  },
+  {
+    "id": "3",
+    "isbnLivro": "978-0132350884",
+    "matriculaMembro": "M2024003",
+    "dataEmprestimo": "2024-10-15T09:00:00.000Z",
+    "dataDevolucaoPrevista": "2024-10-29T09:00:00.000Z",
+    "dataDevolucaoReal": "2024-10-28T16:45:00.000Z",
+    "ativo": false
+  }
+]

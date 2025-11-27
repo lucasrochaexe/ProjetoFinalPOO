@@ -1,0 +1,101 @@
+================================================================================
+                    DADOS DE TESTE - LIVROS CADASTRADOS
+================================================================================
+
+
+Total de livros: 5
+
+================================================================================
+
+LIVRO 1:
+--------
+Título: Clean Code: A Handbook of Agile Software Craftsmanship
+Autor: Robert C. Martin
+ISBN: 978-0132350884
+Ano de Publicação: 2008
+Status: DISPONÍVEL
+Exemplares em estoque: 3
+
+Descrição:
+Livro essencial sobre boas práticas de programação e código limpo.
+Muito utilizado em cursos de desenvolvimento de software.
+
+================================================================================
+
+LIVRO 2:
+--------
+Título: Design Patterns: Elements of Reusable Object-Oriented Software
+Autor: Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides
+ISBN: 978-0201633610
+Ano de Publicação: 1994
+Status: EMPRESTADO
+Exemplares em estoque: 2
+
+Descrição:
+O famoso livro "Gang of Four" sobre padrões de projeto.
+Referência fundamental para Programação Orientada a Objetos.
+
+================================================================================
+
+LIVRO 3:
+--------
+Título: The Pragmatic Programmer: Your Journey to Mastery
+Autor: Andrew Hunt, David Thomas
+ISBN: 978-0135957059
+Ano de Publicação: 2019
+Status: DISPONÍVEL
+Exemplares em estoque: 2
+
+Descrição:
+Guia prático para desenvolvimento de software profissional.
+Edição atualizada do clássico de 1999.
+
+================================================================================
+
+LIVRO 4:
+--------
+Título: Refactoring: Improving the Design of Existing Code
+Autor: Martin Fowler
+ISBN: 978-0134757599
+Ano de Publicação: 2018
+Status: EMPRESTADO
+Exemplares em estoque: 2
+
+Descrição:
+Técnicas e estratégias para melhorar código existente.
+Essencial para manutenção de sistemas legados.
+
+================================================================================
+
+LIVRO 5:
+--------
+Título: Introduction to Algorithms
+Autor: Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein
+ISBN: 978-0262033848
+Ano de Publicação: 2009
+Status: DISPONÍVEL
+Exemplares em estoque: 1
+
+Descrição:
+Livro-texto clássico sobre algoritmos e estruturas de dados.
+Usado em universidades do mundo todo.
+
+================================================================================
+
+RESUMO:
+-------
+Total de livros cadastrados: 5
+Livros disponíveis: 3
+Livros emprestados: 2
+Total de exemplares: 12
+
+OBSERVAÇÕES:
+-----------
+- Todos os livros possuem ISBN válido no formato internacional
+- Os livros emprestados possuem pelo menos 1 exemplar reservado
+- Os anos de publicação variam de 1994 a 2019
+- Todos são livros reais e relevantes para área de TI
+
+================================================================================
+                            FIM DO ARQUIVO
+================================================================================

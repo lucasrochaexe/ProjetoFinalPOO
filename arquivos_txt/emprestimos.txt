@@ -1,0 +1,184 @@
+================================================================================
+                  DADOS DE TESTE - EMPRÉSTIMOS REGISTRADOS
+================================================================================
+
+
+Total de empréstimos: 6 (2 ativos, 4 concluídos)
+
+================================================================================
+
+EMPRÉSTIMO 1:
+-------------
+ID: EMP001
+Livro: Clean Code: A Handbook of Agile Software Craftsmanship
+ISBN: 978-0132350884
+Membro: João Silva Santos
+Matrícula: 2024001
+
+Datas:
+- Data de Empréstimo: 20/02/2024
+- Data de Devolução Prevista: 05/03/2024
+- Data de Devolução Real: 28/02/2024
+
+Status: CONCLUÍDO (Devolvido antes do prazo)
+Observação: Devolução pontual. Sem atrasos.
+
+================================================================================
+
+EMPRÉSTIMO 2:
+-------------
+ID: EMP002
+Livro: Design Patterns: Elements of Reusable Object-Oriented Software
+ISBN: 978-0201633610
+Membro: Maria Oliveira Costa
+Matrícula: 2024002
+
+Datas:
+- Data de Empréstimo: 01/03/2024
+- Data de Devolução Prevista: 15/03/2024
+- Data de Devolução Real: (AINDA NÃO DEVOLVIDO)
+
+Status: ATIVO
+Observação: Empréstimo dentro do prazo. Livro ainda com o membro.
+
+================================================================================
+
+EMPRÉSTIMO 3:
+-------------
+ID: EMP003
+Livro: The Pragmatic Programmer: Your Journey to Mastery
+ISBN: 978-0135957059
+Membro: Pedro Henrique Alves
+Matrícula: 2024003
+
+Datas:
+- Data de Empréstimo: 15/03/2024
+- Data de Devolução Prevista: 29/03/2024
+- Data de Devolução Real: 25/03/2024
+
+Status: CONCLUÍDO (Devolvido antes do prazo)
+Observação: Devolução antecipada. Membro exemplar.
+
+================================================================================
+
+EMPRÉSTIMO 4:
+-------------
+ID: EMP004
+Livro: Refactoring: Improving the Design of Existing Code
+ISBN: 978-0134757599
+Membro: Ana Carolina Ferreira
+Matrícula: 2024004
+
+Datas:
+- Data de Empréstimo: 10/04/2024
+- Data de Devolução Prevista: 24/04/2024
+- Data de Devolução Real: (AINDA NÃO DEVOLVIDO)
+
+Status: ATIVO
+Observação: Empréstimo em andamento. Dentro do prazo previsto.
+
+================================================================================
+
+EMPRÉSTIMO 5:
+-------------
+ID: EMP005
+Livro: Introduction to Algorithms
+ISBN: 978-0262033848
+Membro: Lucas Rodrigues Lima
+Matrícula: 2024005
+
+Datas:
+- Data de Empréstimo: 01/04/2024
+- Data de Devolução Prevista: 15/04/2024
+- Data de Devolução Real: 14/04/2024
+
+Status: CONCLUÍDO (Devolvido antes do prazo)
+Observação: Devolução pontual. Sem pendências.
+
+================================================================================
+
+EMPRÉSTIMO 6:
+-------------
+ID: EMP006
+Livro: Clean Code: A Handbook of Agile Software Craftsmanship
+ISBN: 978-0132350884
+Membro: Juliana Souza Martins
+Matrícula: 2024006
+
+Datas:
+- Data de Empréstimo: 20/04/2024
+- Data de Devolução Prevista: 04/05/2024
+- Data de Devolução Real: 02/05/2024
+
+Status: CONCLUÍDO (Devolvido antes do prazo)
+Observação: Livro devolvido em perfeitas condições.
+
+================================================================================
+
+RESUMO ESTATÍSTICO:
+-------------------
+
+Por Status:
+- Empréstimos Ativos: 2
+- Empréstimos Concluídos: 4
+- Total de Empréstimos: 6
+
+Por Livro:
+- Clean Code: 2 empréstimos (1 ativo, 1 concluído)
+- Design Patterns: 1 empréstimo (1 ativo)
+- The Pragmatic Programmer: 1 empréstimo (1 concluído)
+- Refactoring: 1 empréstimo (1 ativo)
+- Introduction to Algorithms: 1 empréstimo (1 concluído)
+
+Por Membro:
+- João Silva Santos: 1 empréstimo (concluído)
+- Maria Oliveira Costa: 1 empréstimo (ativo)
+- Pedro Henrique Alves: 1 empréstimo (concluído)
+- Ana Carolina Ferreira: 1 empréstimo (ativo)
+- Lucas Rodrigues Lima: 1 empréstimo (concluído)
+- Juliana Souza Martins: 1 empréstimo (concluído)
+
+Desempenho:
+- Taxa de devolução pontual: 100%
+- Média de dias de empréstimo: 12 dias
+- Atrasos registrados: 0
+
+================================================================================
+
+REGRAS DE NEGÓCIO APLICADAS:
+----------------------------
+
+1. Prazo de Empréstimo:
+   - Padrão: 14 dias a partir da data de empréstimo
+   - Renovação: Permitida se não houver reservas
+
+2. Limite por Membro:
+   - Máximo de 3 livros simultaneamente
+   - Não pode emprestar se tiver atrasos
+
+3. Disponibilidade de Livros:
+   - Livro só pode ser emprestado se status = DISPONÍVEL
+   - Status muda para EMPRESTADO ao realizar empréstimo
+   - Status volta para DISPONÍVEL ao devolver
+
+4. Validações Implementadas:
+   - ISBN deve existir no cadastro de livros
+   - Matrícula deve existir no cadastro de membros
+   - Membro não pode ter mais de 3 empréstimos ativos
+   - Livro deve estar disponível para empréstimo
+
+================================================================================
+
+FORMATO DO ID:
+--------------
+Padrão: EMP + Número sequencial de 3 dígitos
+Exemplo: EMP001, EMP002, EMP003...
+
+FORMATO DE DATAS:
+-----------------
+Padrão brasileiro: DD/MM/AAAA
+Exemplo: 20/02/2024
+
+================================================================================
+                            FIM DO ARQUIVO
+================================================================================
